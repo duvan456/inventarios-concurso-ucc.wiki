@@ -1,4 +1,4 @@
-Bienvenidos a la wiki de BOOKS+
+Bienvenidos a la wiki de inventarios-concurso-ucc
 
 ***
 
