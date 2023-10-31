@@ -4,7 +4,7 @@ Bienvenidos a la wiki de inventarios-concurso-ucc
 
 RQF001 - El sistema que permitirá ingresar, editar y eliminar información detallada sobre cada producto en el inventario, incluyendo descripción, códigos, precios y cantidades.
 
-> [HU001 – Iniciar sesión usuario.](https://github.com/duvan456/inventarios-concurso-ucc/wiki/HU001-%E2%80%90-Ingresar-Producto)
+> [HU001 ‐ Ingresar Producto.](https://github.com/duvan456/inventarios-concurso-ucc/wiki/HU001-%E2%80%90-Ingresar-Producto)
 
 > [HU002 – Recuperar contraseña.](https://github.com/duvan456/books/wiki/HU002-%E2%80%93-Recuperar-contrase%C3%B1a)
 
