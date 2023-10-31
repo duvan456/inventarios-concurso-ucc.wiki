@@ -41,3 +41,5 @@ RQF005 - El sistema generará informes periódicos sobre tendencias de demanda, 
 > [HU010 - Modificar cantidad de un producto en el carrito.](https://github.com/duvan456/books/wiki/HU010-%E2%80%93-Modificar-cantidad-de-un-producto-en-el-carrito)
 
 > [HU011 - Eliminar un producto del carrito.](https://github.com/duvan456/books/wiki/HU011-%E2%80%93-Eliminar-un-producto-del-carrito)
+
+***
